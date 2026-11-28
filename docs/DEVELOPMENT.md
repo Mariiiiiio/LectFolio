@@ -32,11 +32,12 @@ dist/LectFolio.app/Contents/MacOS/ListeningDesk --preview --show welcome
 
 ## 產品網站
 
-網站原始檔在 `site/`，發布到公開 repo `Mariiiiiio/lectfolio-site`，網址是 https://mariiiiiio.github.io/lectfolio-site/ 。
+網站原始檔在 `site/`。推送到 `main` 時，GitHub Actions（`.github/workflows/pages.yml`）會用 `scripts/build-site.sh` 組裝網站並以 GitHub Pages 發布，網址是 https://mariiiiiio.github.io/LectFolio/ 。repo 是私有時不會發布，因為免費方案的 GitHub Pages 需要公開 repo。
+
+本機預覽：
 
 ```sh
-bash scripts/publish-site.sh            # 發布
-bash scripts/publish-site.sh /tmp/site  # 只組裝到資料夾，用來本機預覽
+bash scripts/build-site.sh /tmp/site && open /tmp/site/index.html
 ```
 
 隱私政策的正式版本是 `site/privacy.html`。

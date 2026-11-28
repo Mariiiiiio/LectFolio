@@ -6,7 +6,7 @@
 
 <p align="center"><strong>上課跟得上英文，課後帶走繁中筆記。</strong></p>
 <p align="center">即將登上 Mac App Store · macOS 26 · Apple 晶片</p>
-<p align="center"><a href="https://mariiiiiio.github.io/lectfolio-site/zh.html">網站</a> · <a href="https://mariiiiiio.github.io/lectfolio-site/privacy-zh.html">隱私政策</a> · <a href="README.md">English</a> · <strong>繁體中文</strong></p>
+<p align="center"><a href="https://mariiiiiio.github.io/LectFolio/zh.html">網站</a> · <a href="https://mariiiiiio.github.io/LectFolio/privacy-zh.html">隱私政策</a> · <a href="README.md">English</a> · <strong>繁體中文</strong></p>
 
 ![左側是英文逐字稿與繁中翻譯，右側是附來源時間的課堂筆記](docs/images/main.png)
 
@@ -31,7 +31,7 @@ LectFolio 是一款 Mac App，專為在英語授課課堂上課、以繁體中�
 - **筆記只存在本機**：逐字稿、翻譯、筆記和用量紀錄都只存在這台 Mac。
 - **key 存在鑰匙圈**：API key 存在 macOS 的「鑰匙圈」，也就是系統內建、加密保存密碼的地方，Safari 和 Wi-Fi 的密碼也存在這裡。其他 App 要經過你同意才能讀取，key 也只會送到所屬的供應商。
 
-AI 功能會把逐字稿文字從你的 Mac 直接送到你選的供應商。開發者看不到你的課堂內容、筆記或 key。詳見[隱私政策](https://mariiiiiio.github.io/lectfolio-site/privacy-zh.html)。
+AI 功能會把逐字稿文字從你的 Mac 直接送到你選的供應商。開發者看不到你的課堂內容、筆記或 key。詳見[隱私政策](https://mariiiiiio.github.io/LectFolio/privacy-zh.html)。
 
 <p align="center"><img src="site/images/architecture-zh.svg" alt="系統架構：語音辨識、翻譯與儲存都在 Mac 裡完成；只有文字透過 HTTPS 送到 OpenAI（核准後）、Anthropic 或 Google"></p>
 

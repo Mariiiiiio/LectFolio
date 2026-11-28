@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Follow an English lecture live. Leave with notes in your language.</strong></p>
 <p align="center">Coming to the Mac App Store · macOS 26 · Apple silicon</p>
-<p align="center"><a href="https://mariiiiiio.github.io/lectfolio-site/">Website</a> · <a href="https://mariiiiiio.github.io/lectfolio-site/privacy.html">Privacy policy</a> · <strong>English</strong> · <a href="README.zh-TW.md">繁體中文</a></p>
+<p align="center"><a href="https://mariiiiiio.github.io/LectFolio/">Website</a> · <a href="https://mariiiiiio.github.io/LectFolio/privacy.html">Privacy policy</a> · <strong>English</strong> · <a href="README.zh-TW.md">繁體中文</a></p>
 
 ![The English transcript with its Traditional Chinese translation on the left, study notes with source times on the right](docs/images/main.png)
 
@@ -31,7 +31,7 @@ LectFolio is a Mac app for Traditional Chinese speaking students in English-taug
 - **Notes stay local.** Transcripts, translations, notes and usage history are stored only on your Mac.
 - **Keys in the Keychain.** Your API key lives in the macOS Keychain, the encrypted store that also holds your Safari and Wi-Fi passwords. Other apps need your permission to read it, and it is only sent to its own provider.
 
-AI features send transcript text straight from your Mac to the provider you choose. The developer never sees your lectures, notes or keys. Read the [privacy policy](https://mariiiiiio.github.io/lectfolio-site/privacy.html).
+AI features send transcript text straight from your Mac to the provider you choose. The developer never sees your lectures, notes or keys. Read the [privacy policy](https://mariiiiiio.github.io/LectFolio/privacy.html).
 
 <p align="center"><img src="site/images/architecture-en.svg" alt="System architecture: speech recognition, translation and storage run inside the Mac; only text goes over HTTPS to OpenAI (once approved), Anthropic or Google"></p>
 
