@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LectFolio · Follow an English lecture live</title>
+  <meta name="description" content="A Mac app for Traditional Chinese speaking students in English-taught classes: live transcript and translation, study notes that link back to the lecture.">
+  <link rel="alternate" hreflang="zh-Hant" href="zh.html">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./"><img src="images/logo.png" alt="">LectFolio</a>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#privacy">Your data</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="zh.html" lang="zh-Hant">中文</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <h1>Follow an English lecture live.<br>Leave with notes in your language.</h1>
+      <p class="zh">LectFolio 跟頻 · 上課跟得上英文，課後帶走繁中筆記。</p>
+      <p class="lead">A Mac app for Traditional Chinese speaking students in English-taught classes. Read the lecture as it happens, with the translation beside it, and keep notes that point back to the moment each idea was said.</p>
+      <span class="badge">Coming to the Mac App Store · macOS 26 · Apple silicon</span>
+      <img class="shot" src="images/main.png" alt="The English transcript with its Traditional Chinese translation on the left, study notes with source times on the right">
+    </div>
+  </div>
+
+  <section id="how" class="tint">
+    <div class="wrap">
+      <h2>How a class goes</h2>
+      <p class="sub">Keeping up with a fast lecture in a second language and taking notes at the same time is hard. LectFolio does the writing so you can listen.</p>
+      <div class="grid">
+        <div class="card"><div class="step">Before</div><h3>Import the handout</h3><p>A glossary from the PDF keeps course terms translated the same way every time.</p></div>
+        <div class="card"><div class="step">During</div><h3>Read along</h3><p>English on the left, Traditional Chinese beside it. Notes refresh about every two minutes. Ask about the last few minutes without leaving the lecture.</p></div>
+        <div class="card"><div class="step">After</div><h3>Get a study guide</h3><p>An overview, topics and key terms. Click any source time to jump back to what was said. Your own edits are never overwritten.</p></div>
+        <div class="card"><div class="step">Study</div><h3>Export a PDF</h3><p>Formulas typeset properly, with the full bilingual transcript if you want it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <h2>Your class stays on your Mac</h2>
+      <p class="sub">There is no LectFolio server. The developer never sees your lectures, your notes or your keys.</p>
+      <div class="grid">
+        <div class="card"><h3>No recordings</h3><p>Apple's on-device speech recognition turns speech into text. Audio is never saved or uploaded.</p></div>
+        <div class="card"><h3>Notes stay local</h3><p>Transcripts, translations, notes and usage history are stored only on your Mac.</p></div>
+        <div class="card"><h3>Keys in the Keychain</h3><p>Your API key lives in the macOS Keychain, the encrypted store that also holds your Safari passwords, and is only sent to its own provider.</p></div>
+      </div>
+      <a href="images/architecture-en.svg"><img class="arch" src="images/architecture-en.svg" alt="System architecture: speech recognition, translation and storage run inside the Mac; only text goes over HTTPS to OpenAI (once approved), Anthropic or Google"></a>
+      <p class="caption">How the pieces fit. Select the diagram to see it full size.</p>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <h2>What you need</h2>
+      <p class="sub">The live transcript and on-device translation work without any account. AI notes use your own provider account, so you pay the provider directly for what you use.</p>
+      <table>
+        <tr><th></th><th>Used for</th><th>Cost</th></tr>
+        <tr><td>Apple silicon Mac, macOS 26 or later</td><td>Everything</td><td></td></tr>
+        <tr><td>Apple's English speech model and Traditional Chinese translation</td><td>Live transcript and translation</td><td>Free, downloaded once</td></tr>
+        <tr><td>Your own Claude or Gemini API key</td><td>Study notes, study guide, questions</td><td>Billed by the provider to you</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Set up before your first class</h2>
+      <p class="sub">The first launch explains what leaves your Mac, then downloads what your first class needs, so you can start listening right away.</p>
+      <div class="pair">
+        <img src="images/welcome.png" alt="First page: what leaves your Mac, the AI accuracy notice and the age confirmation">
+        <img src="images/setup.png" alt="Second page: download the speech model and translation, allow the microphone">
+      </div>
+      <p class="sub" style="margin-top:28px">Then paste your API key. LectFolio checks it with the provider before saving, and you pick a model for each task.</p>
+      <img class="single" src="images/settings.png" alt="Models and accounts: a provider and model for each task">
+    </div>
+  </section>
+
+  <section id="faq" class="tint">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <details><summary>Is the AI output always right?</summary><p>No. Translations, notes and answers are generated by AI and can be wrong or incomplete. Check important points against the transcript and your course materials.</p></details>
+      <details><summary>Can I record any class?</summary><p>Follow your school's rules, and ask for permission where it is required. Lectures contain other people's words.</p></details>
+      <details><summary>Why do I need to be 18?</summary><p>Anthropic and Google require users of their AI services to be 18 or older.</p></details>
+      <details><summary>Does it work everywhere?</summary><p>The transcript works anywhere. AI features depend on the provider: Anthropic and Google do not serve some regions, including mainland China and Hong Kong.</p></details>
+      <details><summary>Which Gemini key should I use?</summary><p>One from a project with billing enabled. On Google's free tier, Google may use what you send to improve its products.</p></details>
+      <details><summary>Does it support other languages?</summary><p>Not yet. Today it is English speech with Traditional Chinese output. Transcribing lectures in other languages, and notes in other languages, are in development.</p></details>
+      <details><summary>Can I sign in with my ChatGPT plan?</summary><p>Not yet. We will add it if OpenAI approves the app for Sign in with ChatGPT.</p></details>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <footer>
+      <a href="privacy.html">Privacy policy</a> · <a href="https://github.com/Mariiiiiio/lectfolio-site/issues">Contact</a><br>
+      LectFolio is made by an independent developer and is not affiliated with Apple, Anthropic, Google or OpenAI.
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+.build/
+.build-*/
+.runtime/
+.audit/
+dist/
+.DS_Store
+.swiftpm/
+.env
+.env.*
+__pycache__/
+.playwright-mcp/
+
+# Internal notes kept on this Mac only
+HANDOFF.md
+.agents/
+docs/openai-application.md
+docs/provider-terms.md
+experiments/

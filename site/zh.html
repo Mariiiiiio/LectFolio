@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LectFolio 跟頻 · 上課跟得上英文</title>
+  <meta name="description" content="給在英語授課課堂上課的繁中學生的 Mac App：即時英文逐字稿與繁中翻譯，課後筆記每個重點都能點回老師說話的時間。">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="zh.html"><img src="images/logo.png" alt="">LectFolio</a>
+      <nav>
+        <a href="#how">使用流程</a>
+        <a href="#privacy">你的資料</a>
+        <a href="#faq">常見問題</a>
+        <a href="privacy-zh.html">隱私政策</a>
+        <a href="./" lang="en">English</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <h1>上課跟得上英文，<br>課後帶走繁中筆記。</h1>
+      <p class="zh">LectFolio 跟頻</p>
+      <p class="lead">專為在英語授課課堂上課、以繁體中文為母語的學生設計的 Mac App。老師講課時，你會看到英文逐字稿，旁邊同步顯示繁中翻譯。下課後，你會有一份課堂筆記，每個重點都能點回老師說那句話的時間。</p>
+      <span class="badge">即將登上 Mac App Store · macOS 26 · Apple 晶片</span>
+      <img class="shot" src="images/main.png" alt="左側是英文逐字稿與繁中翻譯，右側是附來源時間的課堂筆記">
+    </div>
+  </div>
+
+  <section id="how" class="tint">
+    <div class="wrap">
+      <h2>一堂課怎麼用</h2>
+      <p class="sub">用第二語言聽快速的課，同時還要抄筆記，很難兩邊都顧到。LectFolio 幫你記，你專心聽。</p>
+      <div class="grid">
+        <div class="card"><div class="step">課前</div><h3>匯入講義</h3><p>從 PDF 建立詞彙表，課程用語每次都翻得一致。</p></div>
+        <div class="card"><div class="step">課中</div><h3>邊聽邊看</h3><p>左邊英文，旁邊繁中。筆記約每 2 分鐘更新一次。聽不懂剛剛那段時可以直接提問，不必離開課堂畫面。</p></div>
+        <div class="card"><div class="step">課後</div><h3>產生學習筆記</h3><p>整體摘要、主題和關鍵詞。點來源時間就能跳回老師說的那句話。你修改過的段落不會被覆蓋。</p></div>
+        <div class="card"><div class="step">複習</div><h3>匯出 PDF</h3><p>公式正確排版；需要的話也可以附上完整的雙語逐字稿。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <h2>你的課堂內容留在你的 Mac</h2>
+      <p class="sub">LectFolio 沒有自己的伺服器。開發者看不到你的課堂內容、筆記或 key。</p>
+      <div class="grid">
+        <div class="card"><h3>不錄音</h3><p>用 Apple 的裝置端語音辨識轉成文字，不保存也不上傳錄音。</p></div>
+        <div class="card"><h3>筆記只存在本機</h3><p>逐字稿、翻譯、筆記和用量紀錄都只存在這台 Mac。</p></div>
+        <div class="card"><h3>key 存在鑰匙圈</h3><p>API key 存在 macOS 的「鑰匙圈」，也就是系統內建、加密保存 Safari 密碼的地方，而且只會送到所屬的供應商。</p></div>
+      </div>
+      <a href="images/architecture-zh.svg"><img class="arch" src="images/architecture-zh.svg" alt="系統架構：語音辨識、翻譯與儲存都在 Mac 裡完成；只有文字透過 HTTPS 送到 OpenAI（核准後）、Anthropic 或 Google"></a>
+      <p class="caption">各部分怎麼串起來。點圖可以看大圖。</p>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <h2>需要準備什麼</h2>
+      <p class="sub">沒有任何帳號也能使用即時英文逐字稿和本機翻譯。AI 筆記使用你自己的供應商帳號，用多少由供應商直接向你收費。</p>
+      <table>
+        <tr><th></th><th>用途</th><th>費用</th></tr>
+        <tr><td>Apple 晶片、macOS 26 或更新版本的 Mac</td><td>全部功能</td><td></td></tr>
+        <tr><td>Apple 的英文語音模型與繁中翻譯</td><td>即時逐字稿與翻譯</td><td>免費，只需下載一次</td></tr>
+        <tr><td>你自己的 Claude 或 Gemini API key</td><td>課堂筆記、學習筆記、課堂提問</td><td>由供應商向你收費</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>第一堂課前先準備好</h2>
+      <p class="sub">第一次開啟時，App 會先說明哪些內容會離開你的 Mac，再下載第一堂課需要的資源，準備好就能開始聽。</p>
+      <div class="pair">
+        <img src="images/welcome.png" alt="第一頁：哪些內容會離開 Mac、AI 可能有誤、年齡確認">
+        <img src="images/setup.png" alt="第二頁：下載語音模型與翻譯、允許麥克風">
+      </div>
+      <p class="sub" style="margin-top:28px">接著貼上 API key。LectFolio 會先向供應商確認這組 key 可以使用才儲存，你再為每項工作選擇模型。</p>
+      <img class="single" src="images/settings.png" alt="模型與帳號：每項工作各自選擇供應商與模型">
+    </div>
+  </section>
+
+  <section id="faq" class="tint">
+    <div class="wrap">
+      <h2>常見問題</h2>
+      <details><summary>AI 的內容一定正確嗎？</summary><p>不一定。翻譯、筆記和回答都由 AI 產生，可能不正確或不完整。重要內容請對照逐字稿和課程資料。</p></details>
+      <details><summary>任何課都可以錄嗎？</summary><p>請遵守學校規定，並在需要時取得同意。課堂裡有其他人說的話。</p></details>
+      <details><summary>為什麼要年滿 18 歲？</summary><p>Anthropic 和 Google 都要求使用其 AI 服務的人年滿 18 歲。</p></details>
+      <details><summary>在哪裡都能用嗎？</summary><p>逐字稿在哪裡都能用。AI 功能取決於供應商：Anthropic 和 Google 不提供服務的地區包括中國大陸和香港。</p></details>
+      <details><summary>Gemini 該用哪一種 key？</summary><p>請用已啟用付費的專案 key。在 Google 的免費方案下，Google 可能會把送出的內容用於改進產品。</p></details>
+      <details><summary>支援其他語言嗎？</summary><p>目前還沒有，現在是英文語音、繁體中文輸出。記錄其他語言的課堂、產生其他語言的筆記，這兩項功能正在開發中。</p></details>
+      <details><summary>可以用 ChatGPT 方案登入嗎？</summary><p>目前還不行。如果 OpenAI 核准這個 App 使用「Sign in with ChatGPT」，我們會加入這項功能。</p></details>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <footer>
+      <a href="privacy-zh.html">隱私政策</a> · <a href="https://github.com/Mariiiiiio/lectfolio-site/issues">聯絡我們</a><br>
+      LectFolio 由獨立開發者製作，與 Apple、Anthropic、Google、OpenAI 沒有合作或隸屬關係。
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>LectFolio</string>
+	<key>CFBundleExecutable</key>
+	<string>ListeningDesk</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.Lectfolio</string>
+	<key>CFBundleName</key>
+	<string>LectFolio</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.4</string>
+	<key>CFBundleVersion</key>
+	<string>5</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>收錄現場英文，在本機轉成逐字稿，並產生繁體中文翻譯與筆記。不保存完整錄音。</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>在本機將英文語音轉成逐字稿。</string>
+</dict>
+</plist>
